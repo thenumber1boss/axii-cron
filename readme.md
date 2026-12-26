@@ -9,5 +9,5 @@ Setup (about 10 minutes):
 3. Settings > Actions > General: set "Fork pull request workflows" to require approval,
    and don't add any `pull_request` triggers.
 4. Create a fine-grained token (this repo only, "Actions: read and write") and save it as `KEEPALIVE_TOKEN`.
-5. Actions tab > "Axii cron" > Run workflow once. Both jobs should go green.
+5. Actions tab > "Axii cron" > Run workflow once. Both jobs should go green
 6. In the private Axii repo, remove the Meta poll job from `daily.yml` (the updated file is provided).
